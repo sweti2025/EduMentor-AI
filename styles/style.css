@@ -1,0 +1,314 @@
+/* ==========================
+   GOOGLE FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   GLOBAL
+========================= */
+html,
+body,
+[class*="css"] {
+    font-family: 'Poppins', sans-serif;
+    color: #E2E8F0;
+    background: #090b16;
+}
+
+.stApp {
+    background: linear-gradient(135deg, #070b16, #111827) !important;
+    color: #E2E8F0;
+}
+
+#MainMenu, footer, header {
+    visibility: hidden;
+}
+
+button, input, textarea, select, .stTextInput>div>div>input, .stTextArea>div>div>textarea {
+    color: #E2E8F0 !important;
+}
+
+/* ==========================
+   SIDEBAR
+========================= */
+section[data-testid="stSidebar"] {
+    background: #0f172a !important;
+    border-right: 1px solid rgba(148, 163, 184, 0.12);
+    box-shadow: 4px 0 24px rgba(15, 23, 42, 0.75);
+}
+
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] p {
+    color: #E2E8F0 !important;
+}
+
+section[data-testid="stSidebar"] a {
+    color: #E2E8F0 !important;
+}
+
+/* ==========================
+   TOPBAR
+========================= */
+.topbar-title {
+    color: #F8FAFC;
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.topbar-divider {
+    border: none;
+    height: 1px;
+    background: rgba(148, 163, 184, 0.18);
+    margin-top: 16px;
+}
+
+/* ==========================
+   BUTTON
+========================= */
+.stButton>button {
+    width: 100%;
+    background: linear-gradient(90deg, #7C3AED, #EC4899);
+    color: white !important;
+    border: none;
+    border-radius: 14px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.stButton>button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 30px rgba(124, 58, 237, 0.28);
+}
+
+/* ==========================
+   FORM ELEMENTS
+========================= */
+.stTextInput>div>div>input,
+.stTextArea>div>div>textarea,
+.stSelectbox>div>div>div>div {
+    background: #0f172a !important;
+    color: #E2E8F0 !important;
+    border: 1px solid rgba(148, 163, 184, 0.16) !important;
+}
+
+/* ==========================
+   CARD STYLES
+========================= */
+.feature-card,
+.page-panel,
+.metric-card,
+.dashboard-panel,
+.band-card,
+.status-panel {
+    background: rgba(15, 23, 42, 0.95);
+    color: #E2E8F0;
+    border-radius: 24px;
+    padding: 26px;
+    box-shadow: 0 18px 44px rgba(15, 23, 42, 0.36);
+    transition: transform .25s ease, border .25s ease;
+}
+
+.feature-card:hover,
+.metric-card:hover,
+.band-card:hover,
+.dashboard-panel:hover,
+.status-panel:hover {
+    transform: translateY(-5px);
+    border: 1px solid rgba(124, 58, 237, 0.24);
+}
+
+.feature-card h2,
+.band-card h3,
+.dashboard-panel h3,
+.page-panel h1,
+.metric-value {
+    color: #F8FAFC;
+}
+
+.feature-card h3,
+.band-card p,
+.dashboard-panel p,
+.status-panel div,
+.page-panel p {
+    color: #94A3B8;
+}
+
+.feature-card h2 {
+    font-size: 46px;
+}
+
+/* ==========================
+   DASHBOARD
+========================= */
+.dashboard-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #111827, #0f172a);
+    padding: 36px;
+    border-radius: 26px;
+    box-shadow: 0 24px 82px rgba(15, 23, 42, 0.45);
+    margin-bottom: 26px;
+}
+
+.dashboard-hero-copy {
+    max-width: 60%;
+}
+
+.dashboard-hero-copy .eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    margin-bottom: 16px;
+    color: #A78BFA;
+    font-size: 14px;
+}
+
+.dashboard-hero-copy h1 {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.dashboard-hero-copy p {
+    font-size: 18px;
+    line-height: 1.75;
+    color: #CBD5E1;
+}
+
+.hero-summary {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.hero-pill {
+    background: rgba(124, 58, 237, 0.14);
+    color: #F8FAFC;
+    padding: 16px 20px;
+    border-radius: 18px;
+    min-width: 190px;
+    box-shadow: 0 18px 42px rgba(15, 23, 42, 0.22);
+}
+
+.dashboard-band {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.dashboard-grid {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: 2fr 1fr;
+    margin-bottom: 24px;
+}
+
+.dashboard-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dashboard-list li,
+.dashboard-list div {
+    margin-bottom: 12px;
+    color: #CBD5E1;
+}
+
+.status-panel {
+    padding: 24px;
+}
+
+.band-glow-blue {
+    border: 1px solid rgba(124, 58, 237, 0.38);
+}
+
+.band-glow-violet {
+    border: 1px solid rgba(236, 72, 153, 0.32);
+}
+
+.band-glow-pink {
+    border: 1px solid rgba(79, 70, 229, 0.28);
+}
+
+/* ==========================
+   PAGE PANELS
+========================= */
+.page-panel {
+    margin-bottom: 24px;
+}
+
+.page-panel h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.page-panel p {
+    color: #CBD5E1;
+    margin-bottom: 0;
+}
+
+.page-panel .panel-content {
+    padding-top: 18px;
+}
+
+.panel-heading {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.panel-heading .panel-icon {
+    font-size: 30px;
+    width: 58px;
+    height: 58px;
+    background: rgba(124, 58, 237, 0.20);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.panel-heading h1 {
+    margin: 0;
+}
+
+/* ==========================
+   META STYLES
+========================= */
+[data-testid="metric-container"] {
+    background: rgba(15, 23, 42, 0.95);
+    border-radius: 18px;
+    padding: 15px;
+    box-shadow: 0 18px 44px rgba(15, 23, 42, 0.36);
+}
+
+/* ==========================
+   RESPONSIVE
+========================= */
+@media(max-width: 992px) {
+    .dashboard-hero,
+    .dashboard-band,
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        display: block;
+    }
+
+    .dashboard-hero {
+        flex-direction: column;
+        gap: 24px;
+    }
+}
+
+@media(max-width: 768px) {
+    .dashboard-hero-copy h1 {
+        font-size: 38px;
+    }
+
+    .hero-pill {
+        min-width: 100%;
+    }
+}
