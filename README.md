@@ -98,23 +98,23 @@ Analytics Dashboard
 
 ---
 
-# 📸 Screenshots
+# 📸 Images
 
 ## Home
 
-![Home](assets/images/home.png)
+![Home](home.png)
 
 ---
 
 ## Dashboard
 
-![Dashboard](assets/images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ---
 
 ## Upload Notes
 
-![Upload](assets/images/upload_notes.png)
+![Upload](upload_notes.png)
 
 ---
 
