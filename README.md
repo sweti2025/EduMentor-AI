@@ -1,6 +1,6 @@
 <p align="center">
 
-<img src="assets/banner.png" width="100%"/>
+<img src="assets//logo/banner.svg" width="100%"/>
 
 </p>
 
@@ -102,19 +102,19 @@ Analytics Dashboard
 
 ## Home
 
-![Home](assets/screenshots/home.png)
+![Home](assets/images/home.png)
 
 ---
 
 ## Dashboard
 
-![Dashboard](assets/screenshots/dashboard.png)
+![Dashboard](assets/images/dashboard.png)
 
 ---
 
 ## Upload Notes
 
-![Upload](assets/screenshots/upload_notes.png)
+![Upload](assets/images/upload_notes.png)
 
 ---
 
